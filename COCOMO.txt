@@ -1,0 +1,44 @@
+COCOMO
+
+Exam Question
+
+Use the COCOMO II model to estimate the effort required
+to develop a MIS for ATU.The number of function points
+for the software has been estimated at 102 and the system
+will be developed in Java.
+The organisation has lots of experience in this domain (0) and a
+complete risk analysis has been carried out for the project (0).
+A new team is being put together to work on the project (3).
+The development approach is flexible (0). The organisation was
+recently rated at a maturity level of 2 on the CMM scale.
+The following effort multipliers should be applied to the
+initial estimate.
+Reliability high – 1.33
+Facilities Available low – 1.10
+Schedule Pressure nominal – 1
+
+LOCs = 102(FPS) * 30 = 3060
+
+Formula A x SizeB x M
+
+A = 2.94
+
+Convert function points to LOCs to get size
+
+Calculate the exponent B:
+Precedentedness = 0
+Complete risk analysis = 0
+Development flexibility = 0
+New team = 3
+Process maturity 5- ? (2) = 3
+Total = 6
+B = 1.01 + total (6)/100 = 1.07
+
+Calculate M = 1.33 * 1.10 * 1 = 1.46 
+
+2.94 * 3.06^1.07 8 146 
+2.94 * 3.31 * 1.46 
+9.73 * 1.46
+= 14.21
+
+

@@ -1,0 +1,233 @@
+COCOMO Practical
+
+2. Use the early design COCOMO II model to estimate the effort required to
+develop a software system consisting of an estimated 52 function points
+which will be developed in Java. The organisation has little experience in
+the application domain but have a cohesive team assigned to the project. A
+limited risk analysis has been carried out and the team have total flexibility
+in the process model to be used. The CMM level of the organisation is 3.
+The following cost drivers should be applied to the initial estimate.
+
+Personnel experience very low 1.33
+Personnel capability very high .63
+Schedule nominal 1
+
+PM = 2.94 * Size^B * M 
+
+Size = 52 * 30 = 1,560 Lines of code
+
+B = Precedent                = 4
+    Development Flexibility  = 0
+    Risk Resolution          = 3
+    Team Cohesion            = 0
+    Process maturity         = 2
+                             = 9/100 + 1.01 = 0.09 = 1.10
+
+M = 1.33 * 63 * 1 = 0.84
+
+PM = 2.94 * 1.56^1.10 * 0.84
+2.94 * 1.63 * 0.84
+4.79 *0.84
+
+= 4.02
+
+3. You are in charge of the development of an air traffic control system which
+is designed to coordinate flights into and out of your local airport. The
+system will communicate with a European satellite system to obtain
+information regarding any unusual activity in the airspace over Europe. This
+will require a state-of-the art data communications link with high reliability
+and security. It will also have to link to the air traffic control systems in
+other European countries and will merge the data from these disparate
+systems into a single large database. The number of function points for the
+system has been estimated at 230 and it will be developed using Java. Your
+company has little experience with this type of project though the team you
+are managing have worked well together on a number of previous projects.
+The customer requires the use of a prescribed process and a thorough risk
+analysis has been conducted for the project. Your company has recently
+been rated at CMM level 4.
+
+The following cost drivers should be applied to the initial estimate.
+Reliability and complexity high 1.33
+Platform difficulty extra high 2.61
+Personnel capability high 0.83
+Team support facilities high 0.87
+
+PM = 2.94 * Size^B * M
+
+Size = 230 * 30 = 6,900 Lines of code
+
+B = 4 + 5 + 0 + 1  = 10 /100 +1.01 = 1.11
+
+M = 1.33 * 2.61 * 0.83 * 0.87 = 2.51
+
+PM = 2.94 * 6.9^ 1.11 * 2.51
+2.94 * 8.53 * 2.51
+25.08 * 2.51
+62.95
+
+4. Use the COCOMO II early design model to estimate the effort required to
+develop software for a simple ATM system. The number of function points
+for the software has been estimated at 56 and the system will be developed
+using an O-O language.
+This a new project domain for the organisation, though the team has
+worked well on a number of projects before, and the organisation was
+recently rated at a maturity level of 4 on the CMM scale. No risk analysis has
+been carried out and there is limited flexibility in the development
+approach.
+The following cost drivers should be applied to the initial estimate.
+Reliability high 1.33
+Personnel capability low 1.26
+Tool use low 1.10
+What happens if the project manager decides to increase tool use the
+multiplier now becomes 0.62?
+
+Size = 56 * 30 = 1.68
+
+B = Precedent                = 4 /5
+    Development Flexibility  = 3
+    Risk Resolution          = 5
+    Team Cohesion            = 0
+    Process maturity         = 1
+                             = 13/100 + 1.01 =  = 1.14 /1.15
+
+M = 1.33 * 1.26 * 1.10 = 1.84
+
+(M=0.62)
+
+PM = 2.94 * 1.68^1.14 * 1.84 = 9.77  /9.84
+
+
+5. You are in charge of developing two 45 KLOC systems. The cost driver
+multipliers for each project are nominal in every respect except that
+product P1 has extra-high complexity (2.72) and product P2 has extra-low
+complexity (0.49). For both projects a thorough risk analysis has been
+carried out and the development approach is flexible. To develop the
+products, you have two teams from different software houses at your
+disposal. Team A have worked well together as a team on a number of
+projects, are experienced in the application domain and have recently been
+rated CMM level 5. Team B are a new, inexperienced team with an
+organisational CMM maturity of 1. Use the COCOMO II early design model to:
+
+Estimate the total effort in person months if team A develops product P1
+and team B develops product P2?
+Estimate the total effort in person months if team A develops product P2
+and team B develops product P1?
+Which of the two proceeding staffing assignments makes more sense? Is your
+intuition backed by the predictions of COCOMO II?
+
+M = 2.72
+M = 0.49
+
+Size = 45K LOC
+
+Team A 
+B = Precedent                = 0
+    Development Flexibility  = 0
+    Risk Resolution          = 0
+    Team Cohesion            = 0
+    Process maturity         = 0
+                             = 0/100 + 1.01 =  = 1.01
+
+Team B
+B = Precedent                = 5
+    Development Flexibility  = 0
+    Risk Resolution          = 0
+    Team Cohesion            = 3
+    Process maturity         = 4
+                             = 12/100 + 1.01 =  = 1.13
+
+M = 2.72 * 0.49 = 1.37
+
+Team A
+PM = 2.94 * 0.45^1.01 * 1.37
+	2.94 * 0.45 * 1.37            LEAVE AS 45 NOT O.45
+	1.34 * 1.37
+	1.83	
+
+Team B
+PM = 2.94 * 0.45^1.13 * 1.37
+	2.94 * 0.41 * 1.37
+	1.20 * 1.37
+	1.63
+
+
+
+6. A software manager is in charge of the development of a safety-critical
+software system which is designed to control a radiotherapy machine to
+treat patients suffering from cancer. This system is embedded in the
+machine and must run on a special-purpose processor with a fixed amount
+of memory (8 Mbytes). The machine communicates with a patient database
+system to obtain the details of the patient and, after treatment,
+automatically records the radiation dose delivered and other treatment
+details in the database.
+The COCOMO method is used to estimate the effort required to develop this
+system and an estimate of 26 person-months is computed. All cost driver
+multipliers were set to 1 when making this estimate.
+Explain why this estimate should be adjusted to take project, personnel,
+product and organisational factors into account.
+Suggest four factors that might have significant effects on the initial
+COCOMO estimate and propose possible values for these factors. Justify why
+you have included each factor. 
+
+A value greater than 1 increases
+development effort, a value less than 1
+decreases.
+– RCPX - product reliability and complexity
+– RUSE - the reuse required
+– PDIF - platform difficulty
+– PERS - personnel capability
+– PREX - personnel experience
+– FCIL - the team support facilities
+– SCED - required schedule
+
+7. Give three reasons why algorithmic cost estimates prepared in different
+organisations are not directly comparable. 
+
+Difficulties with Algorithmic Models
+
+◼ The size of a software system can only be known
+accurately when it is finished.
+
+◼ Several factors influence the final size
+– Use of reused systems and components;
+– Programming language;
+– Distribution of system.
+
+◼ As the development process progresses then the
+size estimate becomes more accurate.
+
+◼ The estimates of the factors contributing to B
+and M are subjective and vary according to the
+judgment of the estimator.
+
+◼ Model should be calibrated using an organisation’s
+own historical data, few have this.
+
+◼ Algorithmic cost models are a systematic way to
+estimate the effort required to develop a system.
+However, these models are complex and difficult
+to use.
+
+◼ There are many attributes and considerable scope
+for uncertainty in estimating their values.
+
+◼ This complexity means that the practical
+application of algorithmic cost modeling has been
+limited to a relatively small number of large
+companies, mostly working in defense and
+aerospace systems engineering.
+
+	
+	
+
+
+
+
+
+
+  
+
+
+
+
+

@@ -1,0 +1,167 @@
+Function Point Analysis
+
+1. What is the range for Total Degree of Influence (TDI) when calculating
+the value adjustment factor.
+
+◼ Value Adjustment Factor
+– VAF =0.65 + (0.01 x TDI )
+◼ Hence, VAF can vary in the range from 0.65 (when all are
+low) to 1.35 (when all are high)
+
+
+2. What is the value adjustment factor if all of the factors (Fi) scored a
+value of 5 (strong influence)?
+
+
+3. What is the value adjustment factor if all of the factors (Fi) scored a
+value of 0 (no influence)? 
+
+
+
+4. An application has a base unadjusted function point count of 500, a value
+adjustment factor of 1.10. What is the adjusted function point count? 
+
+500*1.1=550
+
+
+5. A proposed software product has the following
+10 simple external inputs,
+12 complex external outputs,
+12 average external inquiries,
+20 simple internal logical files,
+15 complex external interface files,
+What is the unadjusted function point count?
+The value adjustment factor is 1.25 what is the adjusted function point
+count?
+
+10*3 = 30
+12*7=85
+12*4= average external enquires = 48
+20*7=140
+15*10=150
+-----------
+452 * 125 = 565
+
+
+6. A proposed software product has the following:
+7 simple external inputs, 11 average external inputs and 8 complex
+external inputs
+40 average external outputs,
+5 simple external inquiries,
+18 average internal logical files
+12 complex external interfaces.
+What is the unadjusted function point count?
+The system requires reliable backup and recovery, involves distributed
+processing and has files updated on-line. Rate the influence of each
+factor as 5. How does this affect your estimate?
+
+Value adjustment factor:
+
+7*3 = 21
+11*4 = 44
+8*6 = 48
+---------
+40*5 = 200
+5*3= 15
+18*10 = 180
+12*10 = 120
+-----------
+        628 
+
+5+5+5 = 15
+
+VAF = 0.65 + (0.01 * 15)
+0.65 + (0.15) = 0.8
+
+
+7. A proposed software product has the following:
+4 simple external inputs, 10 average external inputs and 2 complex
+external inputs,
+2 simple and 6 complex external outputs,
+10 average external inquiries,
+4 simple internal logical files and 2 complex internal logical files and
+6 average and 4 complex external interfaces.
+What is the unadjusted function point count?
+The system requires reliable backup and recovery, data communications
+are required, performance is critical and code must be designed to be
+reusable. Rate the influence of each factor as 5. How does this affect
+your estimate?
+
+4*3=12
+10*4=40
+2*6=12
+-------
+-------
+2*4=8
+6*7= 42
+10*4=40
+--------
+--------
+4*7=28
+2*15=30
+-------
+-------
+6*7=42
+4*10=40
+-------
+-------
+UAF point = 294
+-------
+-------
+5+5+5+5=20
+
+VAF= 0.65 + (0.01 * 20)
+0.65 + 0.2 = 0.85
+
+294 * 0.85 = 249.9
+
+
+8. A proposed software product has the following:
+
+2 simple external inputs and 3 complex external inputs,
+1 simple and 4 complex external outputs,
+2 complex external inquiries,
+3 simple internal logical files and 4 complex internal logical files.
+
+The system requires reliable backup and recovery, performance is
+critical, internal processing is complex, code must be designed to be
+reusable, and the system will run in an existing, heavily utilised
+operational environment. The influence of these factors is strong (5).
+Some data communications and on-line data entry is required, a few
+master files are updated on-line and the inputs, outputs, files and
+inquiries are moderately complex. The influence of these factors is
+moderate (3).
+How does the FP count change if all factors are rated at 5?
+
+5 + 5 + 5 + 5 + 5 = 25
+3 + 3 + 3 + 3     = 12
+
+2*3= 6
+3*6= 18
+
+1*4= 4
+4*7= 28
+
+2*6= 12
+
+3*7= 21
+4*15= 60
+
+--------
+149
+--------
+
+
+UAFP = 149 
+
+VAF = 0.65 + (0.01 * 37)
+	0.65 + 0.37 = 1.02
+
+	149 * 1.02 = 151.98
+
+(All 5) 1.1 * 149 = 163.9
+(All 3) 
+	
+
+
+

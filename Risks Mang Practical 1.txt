@@ -1,0 +1,28 @@
+Risk Management 
+
+1)
+Teams inexperience
+Training - pay for
+Reuse of code - More likely to make an arse of it - may not match the way the user wants the system to work
+No senior staff - all leaving - new staff - staff leaving take project knowledge with them
+Fixed price contract - no movement on cost of project
+Unstable requirements
+
+2)
+Time issues for the users to commit time
+Strict deadlines may not be met
+New platform being used
+Management restructuring - new managers during project lifetime
+
+3)
+Interface with existing database
+Requirements of the system are not completely documented
+User are reluctant to use the new system
+New CASE tools -  training
+Essential no overrun
+
+4)
+Rapidly changing requirements - feedback
+Unknown requirements
+Short development cycle
+Initially inexperienced management
